@@ -1,0 +1,11 @@
+aiogram
+matplotlib
+pandas
+numpy
+plotly
+prophet
+python-dotenv
+scikit-learn
+scipy
+tensorflow
+yfinance
